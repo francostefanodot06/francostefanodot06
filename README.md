@@ -80,7 +80,6 @@ Construyo, automatizo y aseguro infraestructura self-hosted de grado productivo:
 | **[🎓 Proyectos Académicos UTN](https://github.com/francostefanodot06/UTN)** | Repositorio de prácticas, estructuras de datos, programación orientada a objetos y bases de datos relacionales/NoSQL de la Tecnicatura en Programación. | `Java` · `Python` · `MySQL` · `MongoDB` |
 
 ---
-
 ## 📊 Actividad en GitHub
 
 <div align="center">
