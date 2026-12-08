@@ -7,9 +7,8 @@
 Construyo, automatizo y aseguro infraestructura self-hosted de grado productivo: clústeres de virtualización multi-nodo, pipelines declarativos (**IaC / CI-CD**), observabilidad full-stack, defensa activa (**SIEM / IPS**) y operaciones asistidas por IA local mediante **Model Context Protocol (MCP)**.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio_Web-11111B?style=for-the-badge&logo=githubpages&logoColor=white)](https://francostefanodot06.github.io/Portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/francostefanodot06/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/francostefanoghiossihrebin/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/francostefanodot06)
-[![Email](https://img.shields.io/badge/Contacto-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:francostefanodot06@gmail.com)
 
 </div>
 
