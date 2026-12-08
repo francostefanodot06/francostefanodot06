@@ -85,7 +85,7 @@ Construyo, automatizo y aseguro infraestructura self-hosted de grado productivo:
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=francostefanodot06&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=francostefanodot06&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117)
+![GitHub Stats](./profile/stats.svg)
+![Top Languages](./profile/top-langs.svg)
 
 </div>
