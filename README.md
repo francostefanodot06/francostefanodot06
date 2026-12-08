@@ -8,7 +8,6 @@ Construyo, automatizo y aseguro infraestructura self-hosted de grado productivo:
 
 [![Portfolio](https://img.shields.io/badge/Portfolio_Web-11111B?style=for-the-badge&logo=githubpages&logoColor=white)](https://francostefanodot06.github.io/Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/francostefanoghiossihrebin/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/francostefanodot06)
 
 </div>
 
@@ -80,11 +79,4 @@ Construyo, automatizo y aseguro infraestructura self-hosted de grado productivo:
 | **[🎓 Proyectos Académicos UTN](https://github.com/francostefanodot06/UTN)** | Repositorio de prácticas, estructuras de datos, programación orientada a objetos y bases de datos relacionales/NoSQL de la Tecnicatura en Programación. | `Java` · `Python` · `MySQL` · `MongoDB` |
 
 ---
-## 📊 Actividad en GitHub
 
-<div align="center">
-
-![GitHub Stats](./profile/stats.svg)
-![Top Languages](./profile/top-langs.svg)
-
-</div>
